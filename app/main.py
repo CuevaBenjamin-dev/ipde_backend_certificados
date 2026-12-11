@@ -691,7 +691,7 @@ def obtener_modulos_por_tema(tipo: str, tema: str) -> list[str]:
     # 3. Si no existe en ninguna caché, usar OpenAI.
     try:
         response = client.responses.create(
-            model="gpt-5-mini",
+            model="gpt-6-luna",
             input=[
                 {"role": "system", "content": "Eres un asistente académico extremadamente estricto."},
                 {"role": "user", "content": build_prompt(tema, count)}
